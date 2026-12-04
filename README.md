@@ -13,7 +13,7 @@ Computer Networks | Cybersecurity | Linux | DevOps learner
   </a>
 
 
-  <a href="https://www.credly.com/earner/earned/badge/dd6e8f58-1566-45e2-b5e1-5b101562117d">
+  <a href="https://www.credly.com/badges/dd6e8f58-1566-45e2-b5e1-5b101562117d/public_url">
     <img src="https://images.credly.com/size/300x340/images/a06a4e98-21bf-49ab-ad70-c61641f26fc8/blob" width="150" style="margin-right:10px;"/>
   </a>
 
