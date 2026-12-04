@@ -7,20 +7,15 @@ Computer Networks | Cybersecurity | Linux | DevOps learner
 ## 🎓 Certifications & Badges
 
 <p align="left">
-
   <a href="https://verify.onecovernepal.com/?id=OCN-INT-26-VD27AE">
     <img src="./certificates/internship-2.png" width="200" style="margin-right:5px;/>
   </a>
-
-
   <a href="https://www.credly.com/badges/dd6e8f58-1566-45e2-b5e1-5b101562117d/public_url">
     <img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="150" style="margin-right:10px;"/>
   </a>
-
   <a href="https://www.credly.com/badges/7a1e75f8-7b75-446f-91f9-d8e523e0b1a5/public_url">
     <img src="https://images.credly.com/images/a30952f3-f354-4233-b02a-690ffe95d190/blob" width="150" style="margin-right:10px;"/>
   </a>
-
   <a href="https://www.credly.com/badges/9d3f2b19-5f80-4350-8d10-02ff51be4432/public_url">
     <img src="https://images.credly.com/size/300x340/images/22a0ece5-ff05-4594-8320-25e55e9ae203/image.png" width="150"/>
   </a>
