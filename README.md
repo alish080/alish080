@@ -8,7 +8,7 @@ Computer Networks | Cybersecurity | Linux | DevOps learner
 
 <p align="left">
   <a href="https://verify.onecovernepal.com/?id=OCN-INT-26-VD27AE">
-    <img src="./certificates/internship-2.png" width="200" style="margin-right:5px;/>
+    <img src="./certificates/internship-2.png" width="200" style="margin-right:5px;"/>
   </a>
   <a href="https://www.credly.com/badges/dd6e8f58-1566-45e2-b5e1-5b101562117d/public_url">
     <img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="150" style="margin-right:10px;"/>
